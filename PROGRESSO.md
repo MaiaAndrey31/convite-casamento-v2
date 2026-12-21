@@ -6,7 +6,7 @@ Tarefa: ETAPA 10 — Infraestrutura definitiva, publicação independente e migr
 - [x] 09.1–09.9 Concluídas (591 passed, 12 skipped, 45 arquivos; 51 integração; 12 E2E; typecheck/lint/build OK; relatórios `etapa09-relatorio-final.md` e `production-readiness.md`).
 - [x] 10.1 Conferência final e preparação — relatório `docs/implementation/etapa10.1-relatorio-preparacao.md` (fluxos críticos, segurança, auditoria de vulnerabilidades, rate limiting, Git). Sem commit/push/deploy.
 - [x] 10.2 Primeiro commit e push — relatório `docs/implementation/etapa10.2-relatorio-git.md` (auditoria de arquivos, assets, vulnerabilidades, rate limiting). Aguardando verificação do push.
-- [ ] 10.3 Firebase definitivo — aguardando autorização.
+- [x] 10.3 Firebase definitivo — relatório `docs/implementation/etapa10.3-relatorio-firebase.md` (projeto `convite-casamento-v2`, app Web `02803a47df7362545177a9`, auth email/password habilitado).
 - [ ] 10.4 Vercel independente — aguardando autorização.
 - [ ] 10.5 Homologação remota — aguardando autorização.
 - [ ] 10.6 Migração dos dados reais — aguardando autorização.
