@@ -1,0 +1,90 @@
+# ============================================================================
+# CASAMENTO ANDREY E AMANDA — .gitignore
+# ============================================================================
+
+# ── Credenciais Firebase e chaves (NUNCA versionar) ─────────────────────────
+*firebase-adminsdk*.json
+*service-account*.json
+*.pem
+*.key
+*.p12
+*.pfx
+*.jks
+*.keystore
+id_rsa*
+id_ed25519*
+*.token
+*secrets*.json
+.pnp.*
+.yarn/*
+!.yarn/patches
+!.yarn/plugins
+!.yarn/releases
+!.yarn/sdks
+!.yarn/versions
+
+# ── Variáveis de ambiente (qualquer variante; .env.example é exceção segura) ─
+.env
+.env.*
+!.env.example
+
+# ── Next.js ─────────────────────────────────────────────────────────────────
+.next/
+out/
+
+# ── Node.js ─────────────────────────────────────────────────────────────────
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# ── Build / Dist ────────────────────────────────────────────────────────────
+dist/
+build/
+
+# ── IDE ─────────────────────────────────────────────────────────────────────
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# ── OS ──────────────────────────────────────────────────────────────────────
+.DS_Store
+Thumbs.db
+
+# ── Testes / Coverage ───────────────────────────────────────────────────────
+coverage/
+.nyc_output/
+playwright-report/
+test-results/
+
+# ── Backups e dados reais (NUNCA versionar) ──────────────────────────────────
+scripts/backups/
+*firestore-backup*.json
+*rsvps-backup*.json
+*-export*.csv
+
+# ── Playwright MCP (snapshots/logs locais) ──────────────────────────────────
+.playwright-mcp/
+*.log
+
+# ── Fotos pessoais do casal (AGUARDA confirmação do dono antes do commit) ───
+# Arquivos permanecem no disco; apenas não entram no primeiro commit.
+public/assets/
+
+# ── Misc ─────────────────────────────────────────────────────────────────────
+*.tsbuildinfo
+next-env.d.ts
+.vercel
+
+# ── Emulator Suite (dados locais de desenvolvimento) ────────────────────────
+.emulator-data/
+firebase-debug.log
+firestore-debug.log
+ui-debug.log
+
+# Logs locais do emulador e scripts de sonda
+.emulator-out.log
+.emulator-err.log
+.probe*.cjs
