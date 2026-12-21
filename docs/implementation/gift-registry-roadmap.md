@@ -553,3 +553,11 @@ CAPTCHA â€” limites respeitados atÃ© aqui.
   ETAPA 04 (limites idÃªnticos ao resolvedor). DuraÃ§Ã£o em minutos com rÃ³tulo
   legÃ­vel; habilitar Ã© decisÃ£o explÃ­cita; auditoria registra chaves
   alteradas.
+
+## BLOCO 10.2 — Primeiro commit e push (2026-12-21)
+
+- Repositório independente: MaiaAndrey31/convite-casamento-v2 (branch main, 323 arquivos, commit 916037c).
+- Auditoria pré-commit: sem segredos reais, sem public/assets/ (fotos pessoais fora do versionamento), sem .env.local/
+ode_modules/.next.
+- Clone temporário verificado: 322 arquivos reproduzíveis sem dependências privadas.
+- Pendências: Firebase/Vercel independentes (BLOCO 10.3), rate limiting distribuído, comprovação individual das 23 vulnerabilidades.
