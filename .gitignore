@@ -88,3 +88,5 @@ ui-debug.log
 .emulator-out.log
 .emulator-err.log
 .probe*.cjs
+.vercel
+.env*
